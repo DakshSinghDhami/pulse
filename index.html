@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>Pulse — Heart Rate Simulator</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>❤️ Pulse</h1>
+      <p class="subtitle">Tap in rhythm. Visualize your heartbeat.</p>
+    </header>
+
+    <div id="pulse-display">
+      <div id="bpm-ring-container">
+        <canvas id="bpm-ring"></canvas>
+        <div id="bpm-value">--</div>
+        <div id="bpm-label">BPM</div>
+      </div>
+      <div id="hr-status">Tap to start</div>
+    </div>
+
+    <div id="tap-area">
+      <p class="tap-hint">👆 Tap here in rhythm with your pulse</p>
+      <div id="pulse-circle"></div>
+    </div>
+
+    <div id="stats-bar">
+      <div class="stat"><span class="stat-label">Current</span><span id="current-bpm">--</span></div>
+      <div class="stat"><span class="stat-label">Resting</span><span id="resting-bpm">--</span></div>
+      <div class="stat"><span class="stat-label">Active</span><span id="active-bpm">--</span></div>
+      <div class="stat"><span class="stat-label">Taps</span><span id="tap-count">0</span></div>
+    </div>
+
+    <div id="chart-container">
+      <h3>📈 History</h3>
+      <canvas id="history-chart"></canvas>
+    </div>
+
+    <div id="controls">
+      <button id="reset-bpm-btn" class="secondary-btn">Reset History</button>
+    </div>
+
+    <div id="info-box">
+      <p><strong>Resting:</strong> 60-100 BPM normal | <strong>Active:</strong> varies by activity</p>
+      <p class="disclaimer">Not for medical use. For entertainment only.</p>
+    </div>
+  </div>
+
+  <div id="fps-monitor">FPS: <span id="fps-value">60</span></div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
