@@ -1,0 +1,15 @@
+{
+  "name": "pulse",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 3437",
+    "build": "tsc && vite build",
+    "preview": "vite preview --port 3437"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "vite": "^5.1.0"
+  }
+}
